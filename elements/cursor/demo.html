@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cursor demo</title>
+<style>
+  :root { --paper: #f5f5f0; --ink: #1b1b1b; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.5 ui-monospace, "JetBrains Mono", Menlo, Consolas, monospace; background: var(--paper); color: var(--ink); }
+  section { padding: 56px max(24px, calc(50vw - 420px)); }
+  section.dark { background: var(--ink); color: var(--paper); }
+  section.grey { background: #808080; color: #fff; }
+  h1 { font-size: 28px; margin: 0 0 8px; }
+  h2 { font-size: 13px; font-weight: 400; opacity: .6; margin: 0 0 20px; }
+  p { max-width: 60ch; margin: 0 0 24px; }
+  .row { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; margin-bottom: 24px; }
+  button, .btn { font: inherit; color: inherit; background: none; border: 1px solid currentColor; padding: 10px 18px; cursor: pointer; text-decoration: none; }
+  .pill { border-radius: 999px; }
+  .soft { border-radius: 10px; }
+  .round { width: 44px; height: 44px; padding: 0; border-radius: 50%; }
+  .own:hover { background: currentColor; }
+  .own:hover span { color: var(--paper); }
+  .dark .own:hover span { color: var(--ink); }
+  a.text { color: inherit; text-underline-offset: 4px; }
+  input { font: inherit; color: inherit; background: none; border: 1px solid currentColor; padding: 10px 12px; width: 260px; }
+  .card { display: block; border: 1px solid currentColor; padding: 28px; max-width: 520px; color: inherit; text-decoration: none; }
+</style>
+</head>
+<body>
+<section>
+  <h1>Cursor</h1>
+  <h2>move the pointer over everything on this page</h2>
+  <p>Idle, it is a dot. Over a control it becomes that control: square on square, round on round.</p>
+  <div class="row">
+    <button>square</button>
+    <button class="soft">soft</button>
+    <button class="pill">pill</button>
+    <button class="round" aria-label="round">o</button>
+  </div>
+  <div class="row">
+    <a class="text" href="#links">a plain text link</a>
+    <a class="text" href="#more">another one, a little longer</a>
+  </div>
+  <div class="row">
+    <input placeholder="a text field">
+    <button class="own"><span>has its own hover</span></button>
+    <button data-cursor="self">data-cursor="self"</button>
+  </div>
+  <a class="card" href="#card">A large clickable area. The dot grows a little and leaves the card alone.</a>
+</section>
+<section class="dark">
+  <h2>on a dark surface</h2>
+  <div class="row">
+    <button>square</button>
+    <button class="pill">pill</button>
+    <button class="round" aria-label="round">o</button>
+    <a class="text" href="#dark">a plain text link</a>
+  </div>
+</section>
+<section class="grey">
+  <h2>on mid-grey, where an inverting dot would vanish without its rim</h2>
+  <div class="row">
+    <button>square</button>
+    <button class="pill">pill</button>
+    <a class="text" href="#grey">a plain text link</a>
+  </div>
+</section>
+<script src="cursor.js" defer></script>
+</body>
+</html>
