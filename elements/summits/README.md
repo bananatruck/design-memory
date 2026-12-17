@@ -19,7 +19,13 @@ There is no animation, so reduced motion has nothing to switch off.
 
 ## Install
 
-Copy [`summits.css`](summits.css) into your project. Both drawings are inside it, so there are no image files.
+Add one line to the `<head>`. Both drawings are inside the stylesheet, so there are no image files.
+
+```html
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/bananatruck/design-memory@main/elements/summits/summits.css">
+```
+
+Or copy [`summits.css`](summits.css) into your project and point the line at your copy:
 
 ```html
 <link rel="stylesheet" href="/summits.css">
