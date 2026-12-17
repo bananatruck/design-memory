@@ -9,6 +9,7 @@ They come from my own sites, mostly [keshavjindal.dev](https://keshavjindal.dev)
 | Element | What it is | Install |
 |---|---|---|
 | [Cursor](elements/cursor) | One small mark that turns into the control under it: a dot when idle, the exact shape of a button when you reach one | One script tag, no dependencies |
+| [Summits](elements/summits) | A footer drawn as a mountain range in the page's own ink, with four of its peaks named | One stylesheet and a few lines of HTML, no dependencies |
 
 ## How an element is saved
 
